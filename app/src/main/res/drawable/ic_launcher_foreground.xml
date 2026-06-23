@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="18"
+        android:translateY="18">
+        <!-- Finger Shape (Hand) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M54,80 L24,80 L24,65 C24,60 28,58 32,58 L32,45 C32,38 42,38 42,45 L42,25 C42,18 52,18 52,25 L52,70 L54,70 C54,70 66,70 66,55 C66,45 66,40 66,40 C66,35 76,35 76,40 L76,65 C76,75 64,80 54,80 Z" />
+
+        <!-- The "Index Finger" Extended -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M37,70 L37,25 C37,18 47,18 47,25 L47,70 Z" />
+
+        <!-- The String/Thread Bow -->
+        <path
+            android:fillColor="#E91E63"
+            android:pathData="M35,38 L49,38 L49,42 L35,42 Z" />
+
+        <!-- Bow Loop Left -->
+        <path
+            android:fillColor="#E91E63"
+            android:pathData="M35,40 C30,35 25,45 35,40 Z" />
+
+        <!-- Bow Loop Right -->
+        <path
+            android:fillColor="#E91E63"
+            android:pathData="M49,40 C54,35 59,45 49,40 Z" />
+
+        <!-- Thread ends -->
+        <path
+            android:strokeColor="#E91E63"
+            android:strokeWidth="1.5"
+            android:pathData="M42,42 L38,50 M42,42 L46,50" />
+    </group>
+</vector>

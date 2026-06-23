@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#121212</color>
+    <color name="surface_variant">#1E1E1E</color>
+    <color name="card_background">#E0E0E0</color>
+    <color name="primary">#0097A7</color>
+    <color name="secondary">#00BCD4</color>
+
+    <!-- Notification Category Colors -->
+    <color name="cat_meeting">#9C27B0</color>
+    <color name="cat_medical">#2196F3</color>
+    <color name="cat_gym">#F4511E</color>
+    <color name="cat_report">#4CAF50</color>
+    <color name="cat_dinner">#7E57C2</color>
+</resources>
